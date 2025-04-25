@@ -1,2 +1,2 @@
-[Introducción](#)
-[Clasificación de errores](#)
+* [Introducción](#)
+* [Clasificación de errores](#)
