@@ -1,4 +1,4 @@
 # [Introducción](#)
-# [Cómo reportat un error ](#)
+# [Cómo reportar un error ](#)
 # Clasificación de errores
 ##  [Errores de facturación](#)
